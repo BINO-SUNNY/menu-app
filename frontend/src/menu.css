@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0d0d0d;
+  color: white;
+}
+
+.menu-container {
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  background: url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c") center/cover;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  letter-spacing: 5px;
+}
+
+.hero p {
+  opacity: 0.8;
+}
+
+/* TABS */
+.tabs {
+  margin: 20px 0;
+}
+
+.tabs button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: 1px solid gold;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.tabs .active {
+  background: gold;
+  color: black;
+}
+
+/* SECTION */
+.section {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: left;
+}
+
+.section h2 {
+  color: #ff4d4d;
+  border-left: 4px solid gold;
+  padding-left: 10px;
+}
+
+/* MENU ITEM */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  border-bottom: 1px dashed gray;
+  padding-bottom: 10px;
+}
+
+.menu-item h3 {
+  margin: 0;
+}
+
+.menu-item p {
+  margin: 5px 0;
+  opacity: 0.7;
+}
+
+
+.item-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.item-form input {
+  padding: 8px;
+  border: none;
+  outline: none;
+}
+
+.item-form button {
+  background: gold;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.menu-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px;
+}
+
+.menu-form input {
+  padding: 8px;
+}
+
+.menu-form button {
+  background: gold;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: gold;
+  border: none;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background: orange;
+}
+
+/* Neon box for submenus */
+.submenu.neon-box {
+  border: 2px solid #00ffff; /* cyan neon border */
+  padding: 10px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+
+  transition: box-shadow 0.3s;
+}
+
+
+
+/* Neon separators for menu items */
+.menu-item.neon-separator {
+  border-bottom: 1px dashed #00ffff;
+}
+
+/* Optional: subtle background for nested submenus */
+.submenu-container {
+  width: 100%; /* full width */
+  padding: 10px 20px; /* spacing on both sides */
+  box-sizing: border-box; /* include padding in width */
+  background: rgba(0, 255, 255, 0.03); /* subtle background for nesting */
+  border-radius: 5px;
+}
+
+/* Adjust add-btn for nested levels */
+.section .add-btn {
+  margin-right: 10px;
+}
