@@ -20,9 +20,14 @@ export default function MenuPage() {
     }
   };
 
-  useEffect(() => {
-    fetchMenus();
-  }, []);
+useEffect(() => {
+  const fetchData = async () => {
+    await fetchItems();
+    await fetchSubMenus();
+  };
+
+  fetchData();
+}, []); // no warning now
 
   return (
     <div className="menu-container">
